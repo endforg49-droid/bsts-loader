@@ -42,7 +42,7 @@ local ICON_HOME = "rbxassetid://13060262529"
 local ICON_CONFIG = "rbxassetid://13312411553"
 local ICON_SETTINGS = "rbxassetid://9753762469"
 local ICON_EXPLOIT = "rbxassetid://13875972589"
-local ICON_BUG = "rbxassetid://12339132641"
+local ICON_BUG = ICON_EXPLOIT
 
 local Players          = game:GetService("Players")
 local TweenService     = game:GetService("TweenService")
